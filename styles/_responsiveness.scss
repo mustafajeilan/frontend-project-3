@@ -1,0 +1,44 @@
+// Responsiveness styled here
+// mobile phones
+@media (min-width: 320px) {
+  .container {
+    max-width: 80%;
+  }
+}
+@media (min-width: 375px) {
+  .container {
+    max-width: 80%;
+  }
+
+  .rating-button {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.4rem;
+  }
+}
+// tablets
+@media (min-width: 768px) {
+  .container {
+    max-width: 50%;
+    height: 400px;
+  }
+
+  .rating-button {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 40%;
+  }
+  
+}
+
+@media (min-width: 1440px) {
+  .container {
+    max-width: 25%;
+  }
+}

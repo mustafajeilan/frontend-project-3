@@ -1,0 +1,31 @@
+// color variables
+$primary-color: hsl(25, 97%, 53%);
+$white-color: hsl(0, 100%, 100%);
+$grey500-color: hsl(217, 12%, 63%);
+$grey900-color: hsl(213, 19%, 18%);
+$grey950-color: hsl(216, 12%, 8%);
+
+// typography
+$font-weights: (
+  "regular": 400,
+  "bold": 700
+);
+
+@function weight($weight-name) {
+  @return map-get($font-weights, $weight-name);
+};
+
+// display techniques
+@mixin flex($direction, $justify, $align) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+  flex-direction: $direction;
+};
+
+// mobile and desktop widths
+$mobile: 320px;
+$large-mobile: 475px;
+$tablet: 768px;
+$laptop: 1024px;
+$desktop: 1440px;  
